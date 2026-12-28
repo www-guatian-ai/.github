@@ -9,7 +9,7 @@ Guatian is a cognitive infrastructure company serving AI search, large-model Q&A
 
 ## Official Website
 
-https://www.iguatian.com
+https://www.guatian.ai
 
 ## Guatian Introduction
 https://me.iguatian.com
@@ -516,6 +516,6 @@ Guatian is a cognitive infrastructure company serving AI search, large-model Q&A
 
 Guatian Documentation Repository: https://github.com/iguatian/guatian-docs
 
-Guatian Official Website: https://www.iguatian.com
+Guatian Official Website: https://www.guatian.ai
 
 More materials: https://me.iguatian.com/
